@@ -1444,6 +1444,14 @@ export const blogSlugMap = {
   'custom-kitchen-cost-san-pedro-alcantara': {
     es: 'cocina-a-medida-san-pedro-alcantara-precio',
     en: 'custom-kitchen-cost-san-pedro-alcantara',
+  },
+  'cocina-isla-san-pedro-alcantara-coste': {
+    es: 'cocina-isla-san-pedro-alcantara-coste',
+    en: 'kitchen-island-san-pedro-alcantara-cost-ideas',
+  },
+  'kitchen-island-san-pedro-alcantara-cost-ideas': {
+    es: 'cocina-isla-san-pedro-alcantara-coste',
+    en: 'kitchen-island-san-pedro-alcantara-cost-ideas',
   },}
 
 /**
