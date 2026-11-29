@@ -1366,8 +1366,9 @@
     "keyword": "reformar piso para alquiler vacacional en San Pedro de Alcantara",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-11-29T17:16:40.612Z"
   },
   {
     "keyword": "materiales para reforma en San Pedro de Alcantara donde comprar",

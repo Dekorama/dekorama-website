@@ -1452,6 +1452,14 @@ export const blogSlugMap = {
   'kitchen-island-san-pedro-alcantara-cost-ideas': {
     es: 'cocina-isla-san-pedro-alcantara-coste',
     en: 'kitchen-island-san-pedro-alcantara-cost-ideas',
+  },
+  'reformar-piso-alquiler-vacacional-san-pedro': {
+    es: 'reformar-piso-alquiler-vacacional-san-pedro',
+    en: 'renovating-apartment-holiday-rental-san-pedro',
+  },
+  'renovating-apartment-holiday-rental-san-pedro': {
+    es: 'reformar-piso-alquiler-vacacional-san-pedro',
+    en: 'renovating-apartment-holiday-rental-san-pedro',
   },}
 
 /**
