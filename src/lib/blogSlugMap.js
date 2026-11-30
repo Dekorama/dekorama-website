@@ -1460,6 +1460,14 @@ export const blogSlugMap = {
   'renovating-apartment-holiday-rental-san-pedro': {
     es: 'reformar-piso-alquiler-vacacional-san-pedro',
     en: 'renovating-apartment-holiday-rental-san-pedro',
+  },
+  'materiales-reforma-san-pedro-alcantara': {
+    es: 'materiales-reforma-san-pedro-alcantara',
+    en: 'renovation-materials-san-pedro-alcantara',
+  },
+  'renovation-materials-san-pedro-alcantara': {
+    es: 'materiales-reforma-san-pedro-alcantara',
+    en: 'renovation-materials-san-pedro-alcantara',
   },}
 
 /**
