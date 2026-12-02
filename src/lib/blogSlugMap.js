@@ -1468,6 +1468,14 @@ export const blogSlugMap = {
   'renovation-materials-san-pedro-alcantara': {
     es: 'materiales-reforma-san-pedro-alcantara',
     en: 'renovation-materials-san-pedro-alcantara',
+  },
+  'reformas-integrales-la-cala-de-mijas-presupuesto-y-plazos': {
+    es: 'reformas-integrales-la-cala-de-mijas-presupuesto-y-plazos',
+    en: 'reformas-integrales-la-cala-de-mijas-cost-and-timeline',
+  },
+  'reformas-integrales-la-cala-de-mijas-cost-and-timeline': {
+    es: 'reformas-integrales-la-cala-de-mijas-presupuesto-y-plazos',
+    en: 'reformas-integrales-la-cala-de-mijas-cost-and-timeline',
   },}
 
 /**
