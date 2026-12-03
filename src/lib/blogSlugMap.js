@@ -1476,6 +1476,14 @@ export const blogSlugMap = {
   'reformas-integrales-la-cala-de-mijas-cost-and-timeline': {
     es: 'reformas-integrales-la-cala-de-mijas-presupuesto-y-plazos',
     en: 'reformas-integrales-la-cala-de-mijas-cost-and-timeline',
+  },
+  'cuanto-cuesta-reforma-integral-la-cala-de-mijas': {
+    es: 'cuanto-cuesta-reforma-integral-la-cala-de-mijas',
+    en: 'cost-of-full-home-renovation-la-cala-de-mijas',
+  },
+  'cost-of-full-home-renovation-la-cala-de-mijas': {
+    es: 'cuanto-cuesta-reforma-integral-la-cala-de-mijas',
+    en: 'cost-of-full-home-renovation-la-cala-de-mijas',
   },}
 
 /**
