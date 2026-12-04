@@ -1398,8 +1398,9 @@
     "keyword": "empresa de reformas integrales en La Cala de Mijas",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-04T17:31:47.804Z"
   },
   {
     "keyword": "reforma integral de piso en La Cala de Mijas",

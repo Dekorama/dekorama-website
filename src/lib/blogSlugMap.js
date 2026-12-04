@@ -1484,6 +1484,14 @@ export const blogSlugMap = {
   'cost-of-full-home-renovation-la-cala-de-mijas': {
     es: 'cuanto-cuesta-reforma-integral-la-cala-de-mijas',
     en: 'cost-of-full-home-renovation-la-cala-de-mijas',
+  },
+  'empresa-reformas-integrales-la-cala-de-mijas': {
+    es: 'empresa-reformas-integrales-la-cala-de-mijas',
+    en: 'full-home-renovations-la-cala-de-mijas',
+  },
+  'full-home-renovations-la-cala-de-mijas': {
+    es: 'empresa-reformas-integrales-la-cala-de-mijas',
+    en: 'full-home-renovations-la-cala-de-mijas',
   },}
 
 /**
