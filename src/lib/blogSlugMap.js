@@ -1492,6 +1492,14 @@ export const blogSlugMap = {
   'full-home-renovations-la-cala-de-mijas': {
     es: 'empresa-reformas-integrales-la-cala-de-mijas',
     en: 'full-home-renovations-la-cala-de-mijas',
+  },
+  'reforma-integral-piso-cala-de-mijas': {
+    es: 'reforma-integral-piso-cala-de-mijas',
+    en: 'apartment-renovation-la-cala-de-mijas',
+  },
+  'apartment-renovation-la-cala-de-mijas': {
+    es: 'reforma-integral-piso-cala-de-mijas',
+    en: 'apartment-renovation-la-cala-de-mijas',
   },}
 
 /**
