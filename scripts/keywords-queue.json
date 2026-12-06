@@ -1414,8 +1414,9 @@
     "keyword": "reforma integral de apartamento en La Cala de Mijas",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-06T17:32:19.639Z"
   },
   {
     "keyword": "reforma integral de villa en La Cala de Mijas",

@@ -1500,6 +1500,14 @@ export const blogSlugMap = {
   'apartment-renovation-la-cala-de-mijas': {
     es: 'reforma-integral-piso-cala-de-mijas',
     en: 'apartment-renovation-la-cala-de-mijas',
+  },
+  'reforma-integral-apartamento-la-cala-de-mijas': {
+    es: 'reforma-integral-apartamento-la-cala-de-mijas',
+    en: 'complete-apartment-renovation-la-cala-de-mijas',
+  },
+  'complete-apartment-renovation-la-cala-de-mijas': {
+    es: 'reforma-integral-apartamento-la-cala-de-mijas',
+    en: 'complete-apartment-renovation-la-cala-de-mijas',
   },}
 
 /**
