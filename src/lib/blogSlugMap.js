@@ -1516,6 +1516,14 @@ export const blogSlugMap = {
   'villa-renovation-la-cala-de-mijas': {
     es: 'reforma-integral-villa-la-cala-de-mijas',
     en: 'villa-renovation-la-cala-de-mijas',
+  },
+  'reforma-bano-completo-la-cala-de-mijas-precio': {
+    es: 'reforma-bano-completo-la-cala-de-mijas-precio',
+    en: 'complete-bathroom-renovation-cost-la-cala-de-mijas-2026',
+  },
+  'complete-bathroom-renovation-cost-la-cala-de-mijas-2026': {
+    es: 'reforma-bano-completo-la-cala-de-mijas-precio',
+    en: 'complete-bathroom-renovation-cost-la-cala-de-mijas-2026',
   },}
 
 /**

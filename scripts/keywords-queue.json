@@ -1430,8 +1430,9 @@
     "keyword": "reforma bano completo La Cala de Mijas precio 2026",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-08T21:00:12.325Z"
   },
   {
     "keyword": "cuanto cuesta reformar un bano en La Cala de Mijas",
