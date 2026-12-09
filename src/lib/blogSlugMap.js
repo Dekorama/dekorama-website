@@ -1524,6 +1524,14 @@ export const blogSlugMap = {
   'complete-bathroom-renovation-cost-la-cala-de-mijas-2026': {
     es: 'reforma-bano-completo-la-cala-de-mijas-precio',
     en: 'complete-bathroom-renovation-cost-la-cala-de-mijas-2026',
+  },
+  'cuanto-cuesta-reformar-un-bano-la-cala-de-mijas': {
+    es: 'cuanto-cuesta-reformar-un-bano-la-cala-de-mijas',
+    en: 'cost-to-renovate-bathroom-la-cala-de-mijias',
+  },
+  'cost-to-renovate-bathroom-la-cala-de-mijias': {
+    es: 'cuanto-cuesta-reformar-un-bano-la-cala-de-mijas',
+    en: 'cost-to-renovate-bathroom-la-cala-de-mijias',
   },}
 
 /**
