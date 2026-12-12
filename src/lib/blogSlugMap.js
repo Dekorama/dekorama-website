@@ -1532,6 +1532,14 @@ export const blogSlugMap = {
   'cost-to-renovate-bathroom-la-cala-de-mijias': {
     es: 'cuanto-cuesta-reformar-un-bano-la-cala-de-mijas',
     en: 'cost-to-renovate-bathroom-la-cala-de-mijias',
+  },
+  'diseno-de-bano-moderno-la-cala-de-mijas': {
+    es: 'diseno-de-bano-moderno-la-cala-de-mijas',
+    en: 'modern-bathroom-design-la-cala-de-mijas',
+  },
+  'modern-bathroom-design-la-cala-de-mijas': {
+    es: 'diseno-de-bano-moderno-la-cala-de-mijas',
+    en: 'modern-bathroom-design-la-cala-de-mijas',
   },}
 
 /**
