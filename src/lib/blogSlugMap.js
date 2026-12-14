@@ -1540,6 +1540,14 @@ export const blogSlugMap = {
   'modern-bathroom-design-la-cala-de-mijas': {
     es: 'diseno-de-bano-moderno-la-cala-de-mijas',
     en: 'modern-bathroom-design-la-cala-de-mijas',
+  },
+  'reforma-cocina-la-cala-de-mijas-pres-presupuesto': {
+    es: 'reforma-cocina-la-cala-de-mijas-pres-presupuesto',
+    en: 'kitchen-renovation-budget-la-cala-de-mijas',
+  },
+  'kitchen-renovation-budget-la-cala-de-mijas': {
+    es: 'reforma-cocina-la-cala-de-mijas-pres-presupuesto',
+    en: 'kitchen-renovation-budget-la-cala-de-mijas',
   },}
 
 /**
