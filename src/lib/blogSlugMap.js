@@ -1548,6 +1548,14 @@ export const blogSlugMap = {
   'kitchen-renovation-budget-la-cala-de-mijas': {
     es: 'reforma-cocina-la-cala-de-mijas-pres-presupuesto',
     en: 'kitchen-renovation-budget-la-cala-de-mijas',
+  },
+  'cocina-a-medida-la-cala-de-mijas-precio': {
+    es: 'cocina-a-medida-la-cala-de-mijas-precio',
+    en: 'custom-kitchen-la-cala-de-mijas-price',
+  },
+  'custom-kitchen-la-cala-de-mijas-price': {
+    es: 'cocina-a-medida-la-cala-de-mijas-precio',
+    en: 'custom-kitchen-la-cala-de-mijas-price',
   },}
 
 /**

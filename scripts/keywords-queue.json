@@ -1462,8 +1462,9 @@
     "keyword": "cocina a medida en La Cala de Mijas precio",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-15T05:48:38.214Z"
   },
   {
     "keyword": "cocina con isla en La Cala de Mijas ideas y coste",
