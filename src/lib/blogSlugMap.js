@@ -1564,6 +1564,14 @@ export const blogSlugMap = {
   'kitchen-island-ideas-cost-la-cala-de-mijas': {
     es: 'cocina-con-isla-la-cala-de-mijas-ideas-y-coste',
     en: 'kitchen-island-ideas-cost-la-cala-de-mijas',
+  },
+  'reformar-piso-alquiler-vacacional-cala-de-mijas': {
+    es: 'reformar-piso-alquiler-vacacional-cala-de-mijas',
+    en: 'holiday-rental-property-renovation-la-cala-de-mijas',
+  },
+  'holiday-rental-property-renovation-la-cala-de-mijas': {
+    es: 'reformar-piso-alquiler-vacacional-cala-de-mijas',
+    en: 'holiday-rental-property-renovation-la-cala-de-mijas',
   },}
 
 /**

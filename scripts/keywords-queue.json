@@ -1478,8 +1478,9 @@
     "keyword": "reformar piso para alquiler vacacional en La Cala de Mijas",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-16T19:13:18.644Z"
   },
   {
     "keyword": "materiales para reforma en La Cala de Mijas donde comprar",
