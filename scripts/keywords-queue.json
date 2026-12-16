@@ -1470,8 +1470,9 @@
     "keyword": "cocina con isla en La Cala de Mijas ideas y coste",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-16T04:00:00.567Z"
   },
   {
     "keyword": "reformar piso para alquiler vacacional en La Cala de Mijas",

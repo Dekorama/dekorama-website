@@ -1556,6 +1556,14 @@ export const blogSlugMap = {
   'custom-kitchen-la-cala-de-mijas-price': {
     es: 'cocina-a-medida-la-cala-de-mijas-precio',
     en: 'custom-kitchen-la-cala-de-mijas-price',
+  },
+  'cocina-con-isla-la-cala-de-mijas-ideas-y-coste': {
+    es: 'cocina-con-isla-la-cala-de-mijas-ideas-y-coste',
+    en: 'kitchen-island-ideas-cost-la-cala-de-mijas',
+  },
+  'kitchen-island-ideas-cost-la-cala-de-mijas': {
+    es: 'cocina-con-isla-la-cala-de-mijas-ideas-y-coste',
+    en: 'kitchen-island-ideas-cost-la-cala-de-mijas',
   },}
 
 /**
