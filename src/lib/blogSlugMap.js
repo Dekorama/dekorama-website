@@ -1572,6 +1572,14 @@ export const blogSlugMap = {
   'holiday-rental-property-renovation-la-cala-de-mijas': {
     es: 'reformar-piso-alquiler-vacacional-cala-de-mijas',
     en: 'holiday-rental-property-renovation-la-cala-de-mijas',
+  },
+  'materiales-reforma-la-cala-de-mijas-donde-comprar': {
+    es: 'materiales-reforma-la-cala-de-mijas-donde-comprar',
+    en: 'renovation-materials-la-cala-de-mijas',
+  },
+  'renovation-materials-la-cala-de-mijas': {
+    es: 'materiales-reforma-la-cala-de-mijas-donde-comprar',
+    en: 'renovation-materials-la-cala-de-mijas',
   },}
 
 /**
