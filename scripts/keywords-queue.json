@@ -1494,8 +1494,9 @@
     "keyword": "reformas integrales Coin presupuesto y plazos",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-18T15:29:12.410Z"
   },
   {
     "keyword": "cuanto cuesta una reforma integral en Coin",

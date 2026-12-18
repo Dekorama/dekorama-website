@@ -1580,6 +1580,14 @@ export const blogSlugMap = {
   'renovation-materials-la-cala-de-mijas': {
     es: 'materiales-reforma-la-cala-de-mijas-donde-comprar',
     en: 'renovation-materials-la-cala-de-mijas',
+  },
+  'reformas-integrales-coin-presupuesto-plazos': {
+    es: 'reformas-integrales-coin-presupuesto-plazos',
+    en: 'coin-home-renovation-costs-timelines',
+  },
+  'coin-home-renovation-costs-timelines': {
+    es: 'reformas-integrales-coin-presupuesto-plazos',
+    en: 'coin-home-renovation-costs-timelines',
   },}
 
 /**
