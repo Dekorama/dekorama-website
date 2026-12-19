@@ -1588,6 +1588,14 @@ export const blogSlugMap = {
   'coin-home-renovation-costs-timelines': {
     es: 'reformas-integrales-coin-presupuesto-plazos',
     en: 'coin-home-renovation-costs-timelines',
+  },
+  'cuanto-cuesta-reforma-integral-coin': {
+    es: 'cuanto-cuesta-reforma-integral-coin',
+    en: 'cost-of-home-renovation-coin-spain',
+  },
+  'cost-of-home-renovation-coin-spain': {
+    es: 'cuanto-cuesta-reforma-integral-coin',
+    en: 'cost-of-home-renovation-coin-spain',
   },}
 
 /**
