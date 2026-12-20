@@ -1596,6 +1596,14 @@ export const blogSlugMap = {
   'cost-of-home-renovation-coin-spain': {
     es: 'cuanto-cuesta-reforma-integral-coin',
     en: 'cost-of-home-renovation-coin-spain',
+  },
+  'empresa-reformas-integrales-coin': {
+    es: 'empresa-reformas-integrales-coin',
+    en: 'integral-renovations-coin-costa-del-sol',
+  },
+  'integral-renovations-coin-costa-del-sol': {
+    es: 'empresa-reformas-integrales-coin',
+    en: 'integral-renovations-coin-costa-del-sol',
   },}
 
 /**

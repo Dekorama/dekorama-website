@@ -1510,8 +1510,9 @@
     "keyword": "empresa de reformas integrales en Coin",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-20T14:57:17.387Z"
   },
   {
     "keyword": "reforma integral de piso en Coin",
