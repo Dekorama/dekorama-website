@@ -1604,6 +1604,14 @@ export const blogSlugMap = {
   'integral-renovations-coin-costa-del-sol': {
     es: 'empresa-reformas-integrales-coin',
     en: 'integral-renovations-coin-costa-del-sol',
+  },
+  'reforma-integral-de-piso-en-coin': {
+    es: 'reforma-integral-de-piso-en-coin',
+    en: 'apartment-renovation-coin-guide',
+  },
+  'apartment-renovation-coin-guide': {
+    es: 'reforma-integral-de-piso-en-coin',
+    en: 'apartment-renovation-coin-guide',
   },}
 
 /**
