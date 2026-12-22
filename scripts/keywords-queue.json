@@ -1526,8 +1526,9 @@
     "keyword": "reforma integral de apartamento en Coin",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-22T16:18:39.425Z"
   },
   {
     "keyword": "reforma integral de villa en Coin",
