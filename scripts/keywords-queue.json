@@ -1534,8 +1534,9 @@
     "keyword": "reforma integral de villa en Coin",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-23T16:05:14.756Z"
   },
   {
     "keyword": "reforma bano completo Coin precio 2026",

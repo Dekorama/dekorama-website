@@ -1620,6 +1620,14 @@ export const blogSlugMap = {
   'complete-apartment-renovation-coin': {
     es: 'reforma-integral-apartamento-coin',
     en: 'complete-apartment-renovation-coin',
+  },
+  'reforma-integral-de-villa-en-coin': {
+    es: 'reforma-integral-de-villa-en-coin',
+    en: 'complete-villa-renovation-guide-coin',
+  },
+  'complete-villa-renovation-guide-coin': {
+    es: 'reforma-integral-de-villa-en-coin',
+    en: 'complete-villa-renovation-guide-coin',
   },}
 
 /**
