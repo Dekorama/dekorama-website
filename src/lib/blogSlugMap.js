@@ -1628,6 +1628,14 @@ export const blogSlugMap = {
   'complete-villa-renovation-guide-coin': {
     es: 'reforma-integral-de-villa-en-coin',
     en: 'complete-villa-renovation-guide-coin',
+  },
+  'reforma-bano-completo-precio': {
+    es: 'reforma-bano-completo-precio',
+    en: 'complete-bathroom-renovation-cost-coin',
+  },
+  'complete-bathroom-renovation-cost-coin': {
+    es: 'reforma-bano-completo-precio',
+    en: 'complete-bathroom-renovation-cost-coin',
   },}
 
 /**
