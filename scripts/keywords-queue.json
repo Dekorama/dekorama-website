@@ -1550,8 +1550,9 @@
     "keyword": "cuanto cuesta reformar un bano en Coin",
     "locale": "both",
     "added": "2026-06-02",
-    "status": "pending",
-    "source": "seed"
+    "status": "done",
+    "source": "seed",
+    "processedAt": "2026-12-25T16:03:51.430Z"
   },
   {
     "keyword": "diseno de bano moderno en Coin",

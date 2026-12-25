@@ -1636,6 +1636,14 @@ export const blogSlugMap = {
   'complete-bathroom-renovation-cost-coin': {
     es: 'reforma-bano-completo-precio',
     en: 'complete-bathroom-renovation-cost-coin',
+  },
+  'cuanto-cuesta-reformar-un-bano-en-coin': {
+    es: 'cuanto-cuesta-reformar-un-bano-en-coin',
+    en: 'bathroom-renovation-cost-coin',
+  },
+  'bathroom-renovation-cost-coin': {
+    es: 'cuanto-cuesta-reformar-un-bano-en-coin',
+    en: 'bathroom-renovation-cost-coin',
   },}
 
 /**
